@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Easy Note</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="hamburger" id="hamburger" aria-label="Menu">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+        <h1 class="title">Easy Note</h1>
+    </header>
+
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Menu</h2>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                <span class="icon">🌙</span>
+            </button>
+        </div>
+        <nav>
+            <ul id="main-menu">
+                <li id="new-note-btn">
+                    <span>+</span> New Note
+                </li>
+            </ul>
+            <div class="sidebar-section-title">Your Notes</div>
+            <ul id="notes-list">
+                <!-- Notes will be dynamically listed here -->
+            </ul>
+        </nav>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Custom Modal -->
+    <div id="custom-modal" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <h3 id="modal-title">Modal Title</h3>
+            <p id="modal-message"></p>
+            <input type="text" id="modal-input" class="hidden" placeholder="Enter name...">
+            <div class="modal-actions">
+                <button id="modal-cancel-btn" class="modal-btn secondary">Cancel</button>
+                <button id="modal-ok-btn" class="modal-btn primary">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <main class="content">
+        <div id="editor-container" class="hidden">
+            <input type="text" id="note-title-display" placeholder="Untitled Note">
+            <textarea id="note-editor" placeholder="Start typing your note..."></textarea>
+        </div>
+        <div id="welcome-screen">
+            <div class="welcome-icon">📝</div>
+            <p>Select <strong>New Note</strong> from the menu to get started.</p>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
